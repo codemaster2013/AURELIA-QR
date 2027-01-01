@@ -1,0 +1,24 @@
+{
+ "name": "Aurelia QR Studio",
+ "short_name": "Aurelia QR",
+ "description": "Design, export and manage QR codes.",
+ "start_url": "./index1.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#BD5528",
+ "theme_color": "#BD5528",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
